@@ -1,0 +1,21 @@
+# Data Files
+Data/Raw/*.mat
+Data/Processed/*.npy
+*.npy
+*.mat
+
+# Models
+Outputs/Models/*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
